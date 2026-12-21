@@ -1,0 +1,20 @@
+{
+  "biomes": {
+    "default": {
+      "water_surface_color": "#268CD9",
+      "water_surface_transparency": 0.62,
+      "water_fog_color": "#1864A8",
+      "water_fog_distance": 44,
+      "fog_identifier": "mifjpn_pt_clouds:fog_default"
+    },
+    "hell": {
+      "fog_identifier": "mifjpn_pt_clouds:fog_nether"
+    },
+    "nether_wastes": {
+      "fog_identifier": "mifjpn_pt_clouds:fog_nether"
+    },
+    "the_end": {
+      "fog_identifier": "mifjpn_pt_clouds:fog_the_end"
+    }
+  }
+}

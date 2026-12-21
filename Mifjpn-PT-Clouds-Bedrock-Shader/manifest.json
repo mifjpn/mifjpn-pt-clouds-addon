@@ -1,0 +1,32 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Mifjpn-PT Clouds Shader (Bedrock)",
+    "description": "Dual-Layer Cloud Shell (320m Cumulus + 2400m Cirrus) & Cobalt Ozone Atmosphere Module for Bedrock 26.0+",
+    "uuid": "2d543df5-192f-5730-afbf-b51103d3d7cc",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "a76063b5-a041-51e3-8fb4-ae32cbe888b0",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "capabilities": [
+    "pbr"
+  ]
+}

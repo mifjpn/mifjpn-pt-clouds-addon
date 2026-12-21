@@ -1,0 +1,120 @@
+{
+  "format_version": "1.26.0",
+  "minecraft:lighting_settings": {
+    "description": {
+      "identifier": "mifjpn_pt_clouds:global_lighting"
+    },
+    "directional_lights": {
+      "orbital": {
+        "sun": {
+          "illuminance": {
+            "0.0": 108000.0,
+            "0.23": 18500.0,
+            "0.27": 420.0,
+            "0.5": 0.0,
+            "0.73": 420.0,
+            "0.77": 18500.0,
+            "1.0": 108000.0
+          },
+          "color": {
+            "0.0": [
+              255,
+              247,
+              236,
+              255
+            ],
+            "0.23": [
+              255,
+              168,
+              96,
+              255
+            ],
+            "0.27": [
+              214,
+              98,
+              62,
+              255
+            ],
+            "0.5": [
+              24,
+              34,
+              58,
+              255
+            ],
+            "0.73": [
+              214,
+              98,
+              62,
+              255
+            ],
+            "0.77": [
+              255,
+              174,
+              104,
+              255
+            ],
+            "1.0": [
+              255,
+              247,
+              236,
+              255
+            ]
+          },
+          "orbital_offset_degrees": 325.0
+        },
+        "moon": {
+          "illuminance": 0.32,
+          "color": [
+            172,
+            198,
+            255,
+            255
+          ]
+        }
+      },
+      "flash": {
+        "illuminance": 18.0,
+        "color": [
+          215,
+          232,
+          255,
+          255
+        ]
+      }
+    },
+    "ambient": {
+      "illuminance": {
+        "0.0": 0.24,
+        "0.25": 0.09,
+        "0.5": 0.025,
+        "0.75": 0.09,
+        "1.0": 0.24
+      },
+      "color": [
+        146,
+        186,
+        255,
+        255
+      ]
+    },
+    "sky": {
+      "intensity": 1.08
+    },
+    "point_lights": {
+      "colors": {
+        "minecraft:torch": "#FF8538",
+        "minecraft:soul_torch": "#56D4FF",
+        "minecraft:lantern": "#FF8E42",
+        "minecraft:soul_lantern": "#56D4FF",
+        "minecraft:campfire": "#FF7C2E",
+        "minecraft:soul_campfire": "#52CEFF",
+        "minecraft:glowstone": "#FFBD6B",
+        "minecraft:shroomlight": "#FFA454",
+        "minecraft:sea_lantern": "#B8F2FF",
+        "minecraft:end_rod": "#F2ECFF",
+        "minecraft:lava": "#FF5E1A",
+        "minecraft:redstone_torch": "#FF2E1F"
+      }
+    }
+  }
+}

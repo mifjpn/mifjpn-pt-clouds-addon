@@ -1,0 +1,82 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:atmosphere_settings": {
+    "description": {
+      "identifier": "mifjpn_pt_clouds:cobalt_dual_cloud_atmosphere"
+    },
+    "sky_zenith_color": {
+      "0.0": [
+        28,
+        78,
+        196,
+        255
+      ],
+      "0.24": [
+        38,
+        62,
+        134,
+        255
+      ],
+      "0.5": [
+        7,
+        13,
+        30,
+        255
+      ],
+      "0.76": [
+        38,
+        62,
+        134,
+        255
+      ],
+      "1.0": [
+        28,
+        78,
+        196,
+        255
+      ]
+    },
+    "sky_horizon_color": {
+      "0.0": [
+        158,
+        202,
+        248,
+        255
+      ],
+      "0.24": [
+        248,
+        144,
+        88,
+        255
+      ],
+      "0.5": [
+        18,
+        28,
+        52,
+        255
+      ],
+      "0.76": [
+        248,
+        150,
+        94,
+        255
+      ],
+      "1.0": [
+        158,
+        202,
+        248,
+        255
+      ]
+    },
+    "horizon_blend_stops": {
+      "min": -0.06,
+      "start": 0.0,
+      "mie_start": 0.04,
+      "max": 0.42
+    },
+    "rayleigh_strength": 1.18,
+    "sun_mie_strength": 0.88,
+    "moon_mie_strength": 0.35,
+    "sun_glare_shape": 8.5
+  }
+}
