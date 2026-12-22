@@ -21,7 +21,7 @@ Java版 [Mifjpn-PT-Clouds](https://github.com/mifjpn/Mifjpn-PT-Clouds)（高度3
   * Hable / Filmic color grading (`VIBRANCE = 0.05`) & default PBR roughness fallbacks.
   * Beer-Lambert water absorption (`#268CD9`), 12-octave wave spectrum, caustics, and dimension volumetric fogs.
 * **Procedural Environment Synthesis (Forward / Mobile Fallback)**
-  * 6-face dual-cloud sky cubemap, torus-periodic `clouds.png`, limb-darkened sun with corona, 8-phase moon atlas, and domain-warped End nebula synthesized directly from `NumPy` + `Pillow`.
+ * 6-face dual-cloud sky cubemap, torus-periodic `clouds.png`, limb-darkened sun with corona, 8-phase moon atlas, and domain-warped End nebula synthesized directly.
 
 ---
 
@@ -31,10 +31,6 @@ Java版 [Mifjpn-PT-Clouds](https://github.com/mifjpn/Mifjpn-PT-Clouds)（高度3
 | :--- | :--- |
 | **`Mifjpn-PT-Clouds-Bedrock-Shader.mcpack`** | Compiled Bedrock 26.0+ shader & dual-cloud atmosphere package |
 | `Mifjpn-PT-Clouds-Bedrock-Shader/` | Unpacked RenderDragon JSONs & synthesized environment assets |
-| `clouds_sky.py` | Chapman + Cobalt Ozone transmittance & 320m/2400m spherical shell cloud solver |
-| `clouds_textures.py` | 6-face cubemap, seamless torus `clouds.png`, sun, 8-phase moon, End nebula & icon generator |
-| `clouds_json.py` | Bedrock 26.0+ (`1.26.0`) lighting, atmosphere, Hable grading, Beer-Lambert water & volumetric fogs |
-| `build_pt_clouds_addon.py` | Clean build & `.mcpack` packaging orchestrator |
 
 ---
 
